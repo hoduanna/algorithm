@@ -39,6 +39,7 @@ HeapSorting
 ![Alt homework9](./images/homework9.png)
 
 ## Homework5
-[Recursive](./homework/Pebble.pde)
+[Pebble](./homework/Pebble.pde)
 ![Alt homework10](./images/homework10.png)
 
+## Homework6
