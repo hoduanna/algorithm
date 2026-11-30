@@ -42,8 +42,9 @@ HeapSorting
 [Pebble](./homework/Pebble.pde)
 ![Alt homework10](./images/homework10.png)
 
-
 ## Homework6
+[BFSDFS](./homework/BFSDFS.pde)
+![Alt homework11](./images/homework11.png)
 
 ## Homework7
 [MST](./homework/MST.pde)
